@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "a8017cc2ee0e9476",
+    "type": "split",
+    "children": [
+      {
+        "id": "299b98aaebf15dd0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e342b987813ccfb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "04.Curso Concepção do produto pós-pesquisa/01.Entendimento do projeto.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01.Entendimento do projeto"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "95edef668b657176",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd926b8554709dde",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1b02efb55613b8a3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "fcf5211b07f910d2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "rsm",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "e7973939567207e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "5.Maio/🟢 Neppo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🟢 Neppo"
+            }
+          },
+          {
+            "id": "2546ad1fa6d4380f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 305.5
+  },
+  "right": {
+    "id": "1b77f82fc4207f64",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed9588303afd4cca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a29bd78191eb249e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "04.Curso Concepção do produto pós-pesquisa/01.Entendimento do projeto.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de 01.Entendimento do projeto"
+            }
+          },
+          {
+            "id": "dbe9e1e4c0cb097a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "React Hooks/1️⃣ Fundamentos dos Hooks.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para 1️⃣ Fundamentos dos Hooks"
+            }
+          },
+          {
+            "id": "433c1db50f655ade",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "8683bbb36e1857f7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 243.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Criar nova base": false,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "1e342b987813ccfb",
+  "lastOpenFiles": [
+    "03.Curso Elaborando projetos estratégicos/05.Apresentando sua proposta.md",
+    "03.Curso Elaborando projetos estratégicos/04.Solução e pilares estratégicos.md",
+    "03.Curso Elaborando projetos estratégicos/03.Proposta de valor.md",
+    "03.Curso Elaborando projetos estratégicos/01.A nova estratégia da Tripideias.md",
+    "03.Curso Elaborando projetos estratégicos/02.Perfil do cliente.md",
+    "08.Curso de UX Research Entrevistando pessoas usuárias/05.Resultados.md",
+    "08.Curso de UX Research Entrevistando pessoas usuárias/04.Condução e entrevista.md",
+    "08.Curso de UX Research Entrevistando pessoas usuárias/03.Preparação.md",
+    "08.Curso de UX Research Entrevistando pessoas usuárias/02.Planejamento.md",
+    "08.Curso de UX Research Entrevistando pessoas usuárias/01.Objetivo.md",
+    "08.Curso de UX Research Entrevistando pessoas usuárias",
+    "07.Curso deDesign Thinking Viabilizando soluções/05.Validando ideias.md",
+    "07.Curso deDesign Thinking Viabilizando soluções/04.Prototipagem.md",
+    "07.Curso deDesign Thinking Viabilizando soluções/03.Ideação.md",
+    "07.Curso deDesign Thinking Viabilizando soluções/02.Análise e Síntese.md",
+    "07.Curso deDesign Thinking Viabilizando soluções/01.Imersão.md",
+    "06.Curso de UX Research Metodologias e imersão em pesquisa/01.Pesquisa em UX.md",
+    "01.Curso Entenda a área da User Experience/01.A experiência do usuário.md",
+    "07.Curso deDesign Thinking Viabilizando soluções/Sem título.md",
+    "06.Curso de UX Research Metodologias e imersão em pesquisa/04.Descobertas e Resultados.md",
+    "07.Curso deDesign Thinking Viabilizando soluções/Sem título",
+    "07.Curso deDesign Thinking Viabilizando soluções",
+    "06.Curso de UX Research Metodologias e imersão em pesquisa/03.Imersão ao tema.md",
+    "06.Curso de UX Research Metodologias e imersão em pesquisa/02.Plano de pesquisa.md",
+    "05.Curso Criando um portfólio em UX/04.Divulgando o seu portfólio.md",
+    "05.Curso Criando um portfólio em UX/01.Criando meu portfólio.md",
+    "05.Curso Criando um portfólio em UX/02.Storytelling e estrutura.md",
+    "05.Curso Criando um portfólio em UX/03.Portfólio na prática.md",
+    "04.Curso Concepção do produto pós-pesquisa/04.Produto final.md",
+    "06.Curso de UX Research Metodologias e imersão em pesquisa",
+    "05.Hands On",
+    "02.Pesquisas",
+    "03.Questionários",
+    "01. Orientações Gerais",
+    "04.Atividades",
+    "Daily Questions"
+  ]
+}
